@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="../public/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Dashboard</h1>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Manage Trainers</h2>
+      <div id="trainers-list"></div>
+      <form id="addTrainerForm">
+        <input type="text" id="trainerName" placeholder="Trainer Name" required>
+        <input type="text" id="specialty" placeholder="Specialty" required>
+        <button type="submit" class="btn-secondary">Add Trainer</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>View Active Subscriptions</h2>
+      <div id="subscription-list"></div>
+    </section>
+  </main>
+
+  <script>
+    const token = localStorage.getItem('token');
+    if (!token) {
+      alert('Access Denied! Redirecting to login...');
+      window.location.href = '/login.html';
+    }
+
+    // Logout
+    function logout() {
+      localStorage.removeItem('token');
+      window.location.href = '/login.html';
+    }
+
+    // Fetch and Display Trainers
+    async function fetchTrainers() {
+      const res = await fetch('/api/trainers', {
+        method: 'GET',
+        headers: { Authorization: `Bearer ${token}` },
+      });
+      const trainers = await res.json();
+      document.getElementById('trainers-list').innerHTML = trainers.map(trainer => `
+        <div>
+          <h3>${trainer.name}</h3>
+          <p>Specialty: ${trainer.specialty}</p>
+          <button onclick="deleteTrainer('${trainer.id}')">Delete</button>
+        </div>
+      `).join('');
+    }
+
+    fetchTrainers();
+  </script>
+</body>
+</html>

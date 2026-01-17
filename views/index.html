@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitMesh - Transform Your Body, Transform Your Life</title>
+  <link rel="stylesheet" href="/public/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="/" class="logo">FitMesh</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#membership">Membership</a></li>
+          <li><a href="#classes">Classes</a></li>
+          <li><a href="#trainers">Personal Training</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#blogs">Blogs</a></li>
+          <li><a href="/views/login.html" class="btn-cta">Get Started Now</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">🏋️ #1 Fitness Center in Your City</div>
+        <h1>Elevate Your <span class="highlight">Fitness</span> with Personalized Guidance</h1>
+        <p>Our dedicated trainers and customized plans are here to help you reach your goals. Join thousands who have transformed their lives with FitMesh.</p>
+        <div class="hero-buttons">
+          <a href="/views/signup.html" class="btn-main">
+            Get Started Today
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#classes" class="btn-secondary">
+            <i class="fas fa-play"></i>
+            Explore Classes
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>15K+</h3>
+            <p>Active Members</p>
+          </div>
+          <div class="stat-item">
+            <h3>50+</h3>
+            <p>Expert Trainers</p>
+          </div>
+          <div class="stat-item">
+            <h3>100+</h3>
+            <p>Fitness Programs</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&h=700&fit=crop" alt="Fitness Training">
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits/Features Section -->
+  <section class="features" id="features">
+    <div class="section-header">
+      <h2>Benefits of One-on-One Sessions</h2>
+      <p>Experience the difference with personalized training designed just for you</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit">
+        <div class="benefit-icon">
+          <i class="fas fa-user-check"></i>
+        </div>
+        <h3>Personalized Attention</h3>
+        <p>Get dedicated coaching and support tailored to your unique fitness journey and goals.</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-icon">
+          <i class="fas fa-dumbbell"></i>
+        </div>
+        <h3>Customized Workouts</h3>
+        <p>Workouts designed specifically for your fitness level and objectives to maximize results.</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-icon">
+          <i class="fas fa-fire"></i>
+        </div>
+        <h3>Accountability & Motivation</h3>
+        <p>Stay on track with consistent guidance that keeps you motivated and committed.</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-icon">
+          <i class="fas fa-chart-line"></i>
+        </div>
+        <h3>Progress Tracking</h3>
+        <p>Regular assessments to track your progress and celebrate your achievements.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Membership/Pricing Section -->
+  <section class="membership" id="membership">
+    <div class="section-header">
+      <h2>Choose Your Membership</h2>
+      <p>Flexible plans designed to fit your lifestyle and fitness goals</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <h3>Basic</h3>
+        <div class="price">$29<span>/month</span></div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check"></i> Access to gym equipment</li>
+          <li><i class="fas fa-check"></i> Locker room access</li>
+          <li><i class="fas fa-check"></i> Free WiFi</li>
+          <li><i class="fas fa-check"></i> 2 Guest passes per month</li>
+        </ul>
+        <a href="/views/signup.html" class="btn-secondary">Get Started</a>
+      </div>
+      <div class="pricing-card featured">
+        <div class="pricing-badge">Most Popular</div>
+        <h3>Premium</h3>
+        <div class="price">$59<span>/month</span></div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check"></i> Everything in Basic</li>
+          <li><i class="fas fa-check"></i> Unlimited group classes</li>
+          <li><i class="fas fa-check"></i> Nutrition consultation</li>
+          <li><i class="fas fa-check"></i> Personal training session/month</li>
+          <li><i class="fas fa-check"></i> Sauna & spa access</li>
+        </ul>
+        <a href="/views/signup.html" class="btn-main">Get Started</a>
+      </div>
+      <div class="pricing-card">
+        <h3>Elite</h3>
+        <div class="price">$99<span>/month</span></div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check"></i> Everything in Premium</li>
+          <li><i class="fas fa-check"></i> Unlimited personal training</li>
+          <li><i class="fas fa-check"></i> Priority booking</li>
+          <li><i class="fas fa-check"></i> Exclusive member events</li>
+          <li><i class="fas fa-check"></i> Recovery & massage therapy</li>
+        </ul>
+        <a href="/views/signup.html" class="btn-secondary">Get Started</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Classes Section -->
+  <section class="classes" id="classes">
+    <div class="section-header">
+      <h2>Our Fitness Classes</h2>
+      <p>From high-intensity workouts to mindful yoga, we have something for everyone</p>
+    </div>
+    <div class="classes-grid">
+      <div class="class-card">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&h=400&fit=crop" alt="Yoga Class">
+        <div class="class-overlay">
+          <h3>Yoga & Meditation</h3>
+          <p>Find your inner peace</p>
+        </div>
+        <a href="#" class="btn-icon"><i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="class-card">
+        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=400&fit=crop" alt="Strength Training">
+        <div class="class-overlay">
+          <h3>Strength Training</h3>
+          <p>Build muscle & power</p>
+        </div>
+        <a href="#" class="btn-icon"><i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="class-card">
+        <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=400&h=400&fit=crop" alt="Cardio">
+        <div class="class-overlay">
+          <h3>Cardio & HIIT</h3>
+          <p>Burn calories fast</p>
+        </div>
+        <a href="#" class="btn-icon"><i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="class-card">
+        <img src="https://images.unsplash.com/photo-1607962837359-5e7e89f86776?w=400&h=400&fit=crop" alt="Spinning">
+        <div class="class-overlay">
+          <h3>Spinning Classes</h3>
+          <p>High-energy cycling</p>
+        </div>
+        <a href="#" class="btn-icon"><i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trainers Section -->
+  <section class="trainers" id="trainers">
+    <div class="section-header">
+      <h2>Meet Our Expert Trainers</h2>
+      <p>Certified professionals dedicated to helping you achieve your fitness goals</p>
+    </div>
+    <div class="trainers-grid">
+      <div class="trainer-card">
+        <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=400&h=350&fit=crop" alt="Trainer">
+        <div class="trainer-info">
+          <h3>Alex Johnson</h3>
+          <p class="specialty">Strength & Conditioning</p>
+          <div class="trainer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="trainer-card">
+        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=400&h=350&fit=crop" alt="Trainer">
+        <div class="trainer-info">
+          <h3>Sarah Williams</h3>
+          <p class="specialty">Yoga & Wellness</p>
+          <div class="trainer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="trainer-card">
+        <img src="https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?w=400&h=350&fit=crop" alt="Trainer">
+        <div class="trainer-info">
+          <h3>Mike Chen</h3>
+          <p class="specialty">HIIT & Cardio</p>
+          <div class="trainer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="trainer-card">
+        <img src="https://images.unsplash.com/photo-1606889464198-fcb18894cf50?w=400&h=350&fit=crop" alt="Trainer">
+        <div class="trainer-info">
+          <h3>Emma Davis</h3>
+          <p class="specialty">Nutrition & Weight Loss</p>
+          <div class="trainer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-header">
+      <h2>What Our Members Say</h2>
+      <p>Real stories from real people who transformed their lives with FitMesh</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p class="quote">"FitMesh completely changed my life. The trainers are incredibly supportive and the facilities are top-notch. I've lost 30 pounds and gained so much confidence!"</p>
+        <div class="testimonial-author">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" alt="Member">
+          <div>
+            <h4>Jessica Martinez</h4>
+            <p>Member since 2024</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p class="quote">"The personal training sessions are worth every penny. My trainer understands my goals and pushes me just the right amount. Highly recommend!"</p>
+        <div class="testimonial-author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="Member">
+          <div>
+            <h4>David Thompson</h4>
+            <p>Member since 2023</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p class="quote">"Best gym I've ever been to! The community is amazing, the classes are fun, and I actually look forward to working out now. Thank you FitMesh!"</p>
+        <div class="testimonial-author">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop" alt="Member">
+          <div>
+            <h4>Amanda Lee</h4>
+            <p>Member since 2024</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Personal Training Info Section -->
+  <section class="features" id="personal-training">
+    <div class="section-header">
+      <h2>Flexible Personal Training</h2>
+      <p>We understand that your schedule is unique, which is why we offer flexible Personal Training sessions</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit">
+        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c149a?w=400&h=250&fit=crop" alt="Morning Sessions">
+        <h3>Early Morning Sessions</h3>
+        <p>Start your day right with energizing workouts before the world wakes up.</p>
+      </div>
+      <div class="benefit">
+        <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=400&h=250&fit=crop" alt="Afternoon Training">
+        <h3>Flexible Afternoon Slots</h3>
+        <p>Perfect for lunch breaks or mid-day energy boosts to keep you going.</p>
+      </div>
+      <div class="benefit">
+        <img src="https://images.unsplash.com/photo-1576678927484-cc907957088c?w=400&h=250&fit=crop" alt="Evening Workouts">
+        <h3>Evening Wind-Down</h3>
+        <p>End your day with workouts that help you de-stress and sleep better.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section" id="cta">
+    <h2>Unlock Your Full Potential Today</h2>
+    <p>Join thousands of members who are transforming their lives with personalized training</p>
+    <a href="/views/signup.html" class="btn-main">
+      Sign Up Now
+      <i class="fas fa-arrow-right"></i>
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <h3>FitMesh</h3>
+        <p><strong>Email Us</strong></p>
+        <p><a href="mailto:hello@fitmesh.com">hello@fitmesh.com</a></p>
+        <br>
+        <p>95, Fitness Avenue, Downtown</p>
+        <p>New York, NY - 10001</p>
+        <br>
+        <p><a href="#">Help & Support</a></p>
+        <p><strong>Our Social Profiles</strong></p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#">Home</a>
+        <a href="#membership">Membership</a>
+        <a href="#classes">Classes</a>
+        <a href="#trainers">Personal Training</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#events">Events</a>
+        <a href="#blogs">Blogs</a>
+      </div>
+      <div class="footer-gallery">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=200&h=150&fit=crop" alt="Gym">
+          <a href="#" class="btn-icon"><i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=200&h=150&fit=crop" alt="Training">
+          <a href="#" class="btn-icon"><i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=200&h=150&fit=crop" alt="Class">
+          <a href="#" class="btn-icon"><i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 FitMesh. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const navLinks = document.querySelector('.nav-links');
+    
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+      });
+    }
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Navbar background on scroll
+    window.addEventListener('scroll', () => {
+      const navbar = document.querySelector('.navbar');
+      if (window.scrollY > 50) {
+        navbar.style.backgroundColor = 'rgba(15, 15, 15, 0.98)';
+      } else {
+        navbar.style.backgroundColor = 'rgba(15, 15, 15, 0.95)';
+      }
+    });
+  </script>
+</body>
+</html>
